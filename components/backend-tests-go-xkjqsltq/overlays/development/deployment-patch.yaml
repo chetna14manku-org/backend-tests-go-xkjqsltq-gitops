@@ -12,5 +12,5 @@ spec:
   template:
     spec:
       containers:
-        - image: quay.io/chetna14manku_org/backend-tests-go-xkjqsltq:69b674b03d4f55928849ea4834aba79900265183
+        - image: quay.io/chetna14manku_org/backend-tests-go-xkjqsltq:582240743d2b35d26ce20e3e4e81928cfda319c1
           name: container-image
